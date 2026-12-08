@@ -4,23 +4,36 @@ All notable changes to ds-web will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.3] - 2026-12-08
+
+### Added
+- New carousel for the pictures in the hero area added
+
+### Changed
+- Changed behavior for the severity response because backend changed their logic
+- Removed the preview for the time slider component on the frontpage
+- Enhanced the search field based on UX recommendations
+- A few minor bug fixes
+- Tiny cleanup in the CHANGELONG.md
+
 ## [1.3.2] - 2026-11-11
-## Changed
+
+### Changed
 - Fixed issue with counting number for reruns
 - Fixed issue with adding all of the reruns to searchResult array
 
 ## [1.3.1] - 2026-11-11
 
-## Changed
+### Changed
 - Fixed incorrect English grammar
 - Changed text for the rerun count matching the search
 
 ## [1.3.0] - 2026-11-09
 
-## Added
+### Added
 - Display rerun on the searchpage, in a dropdown sorted by latest. Displays 5 results, and if more exists, theres a link to search for all reruns for this program
 
-## Changed
+### Changed
 - Search now filters away results with the same rerun_cluster_id. 
 - Margin/ padding adjustments on the frontpage
 - Accessibility changes throughout the site.
@@ -32,7 +45,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.2.1] - 2026-08-20
 
-## Changed
+### Changed
 - Fixed small bug where filters status button would not visually update after a star search.
 - Changed a few h2 and h3 around.
 - fixed min-height on item-slider content for a more smooth transition between content and skeletons.
@@ -42,33 +55,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.2.0] - 2026-08-19
 
-## Changed
+### Changed
 - New design throughout the entire platform.
 - Updated filter placement and reworked filter containers.
 - Updates to timeline design.
 - Various minor bugfixes throughout the entire platform.
 
-## Added
+### Added
 - New filter feature for only searching in titles or descriptions.
 
 ## [1.1.11] - 2026-06-17
 
-## Changed
+### Changed
 - Some more styling on the buttons missing from the last iteration.
 - The thumbnail function has been rewritten to now use kalturaId instead of fileId (this is a breaking change).
 
 ## [1.1.10] - 2026-05-20
 
-## Changed
+### Changed
 - A few missing buttons has now been converted to the KBButton component.
 - The timeline function on the frontpage now sorts randomly on the initial call aswell.
 
-# Added
+## Added
 - New annotations from preservica on audio programs.
 
 ## [1.1.9] - 2026-04-30
 
-## Changed
+### Changed
 - Various fixes to design based on the UX research (font and font-size alignments).
 - Various small bugfixes.
 - Some translations changed based on feedback.
@@ -214,6 +227,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - z-index changed to account for new position on current filters.
 
 ## [1.0.11] - 2024-12-06
+
 ### Added
 - Updated dependencies in the entire repo.
 
