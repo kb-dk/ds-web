@@ -335,31 +335,31 @@ export default defineComponent({
 					'messages-error',
 					getErrorHeadline(typedResponse.data.severity),
 					typedResponse.data.alert1,
-					getSevertiyFromResponse(typedResponse.data.severity),
+					getSeverityFromResponse(typedResponse.data.severity),
 					true,
 					Priority.HIGH,
 				);
 			}
 		};
 
-		const getErrorHeadline = (severity?: Severity): string => {
-			if (severity === 1) {
+		const getErrorHeadline = (severity?: string | undefined): string => {
+			if (severity === '1') {
 				return 'Succes';
-			} else if (severity === 2) {
+			} else if (severity === '2') {
 				return 'Information';
-			} else if (severity === 3) {
+			} else if (severity === '3') {
 				return 'Vigtig besked';
 			} else {
 				return 'Fejlmeddelelse';
 			}
 		};
 
-		const getSevertiyFromResponse = (severity?: Severity): Severity => {
-			if (severity === 1) {
+		const getSeverityFromResponse = (severity?: string | undefined): Severity => {
+			if (severity === '1') {
 				return Severity.SUCCESS;
-			} else if (severity === 2) {
+			} else if (severity === '2') {
 				return Severity.INFO;
-			} else if (severity === 3) {
+			} else if (severity === '3') {
 				return Severity.WARNING;
 			} else {
 				return Severity.ERROR;

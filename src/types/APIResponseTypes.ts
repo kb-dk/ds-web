@@ -125,7 +125,7 @@ export interface CustomAxiosRequestConfig extends AxiosRequestConfig {
 
 export interface APIAuthMessagesType {
 	data: {
-		severity?: number;
+		severity?: string;
 		alert1: string;
 		streamingBaseUrlVideo: string;
 		AudioUiConfId: string;

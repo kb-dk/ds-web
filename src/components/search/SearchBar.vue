@@ -442,7 +442,7 @@ input:focus {
 	border: none;
 	background-clip: padding-box;
 	box-sizing: border-box;
-	font-size: var(--fs-base-alpha);
+	font-size: var(--fs-sm);
 }
 
 .form-control::placeholder {
